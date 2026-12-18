@@ -27,7 +27,6 @@ Here are some ideas to get you started:
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=Lukeli0425&show_icons=true&theme=aura" alt="Tianao's GitHub stats" height="170" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Lukeli0425&layout=compact&theme=aura" alt="Top Langs" height="170" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Lukeli0425&layout=compact&theme=aura&hide=jupyter%20notebook" alt="Top Langs" height="175" />
 </p>
-
 ![](https://komarev.com/ghpvc/?username=Lukeli0425&color=blueviolet)
